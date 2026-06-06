@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>CAFFÉ — ابدأ يومك بكوب قهوة رائع</title>
+
+    <!-- ==============================
+       Google Fonts: Cairo + Tajawal
+  =============================== -->
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;600;700;900&family=Tajawal:wght@300;400;500;700&display=swap"
+        rel="stylesheet" />
+
+    <!-- Font Awesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+
+    <!-- Main Stylesheet -->
+    <link rel="stylesheet" href="/Styles/style.css" />
+</head>
+
+<body>
+
+    <!-- ================================================
+       HEADER / NAVBAR
+       Sticky navigation with logo, links, hamburger
+  ================================================= -->
+    <header class="navbar" id="navbar">
+        <div class="container navbar__inner">
+
+            <!-- Logo -->
+            <a href="#" class="navbar__logo">
+                CAFFÉ <i class="fa-solid fa-mug-hot navbar__logo-icon"></i>
+            </a>
+
+            <!-- Desktop Navigation Links -->
+            <nav class="navbar__links" id="navLinks" aria-label="القائمة الرئيسية">
+                <a href="#home" class="navbar__link">الرئيسية</a>
+                <a href="#features" class="navbar__link">المميزات</a>
+                <a href="#menu" class="navbar__link">القائمة</a>
+                <a href="#about" class="navbar__link">من نحن</a>
+                <a href="#contact" class="navbar__link">تواصل معنا</a>
+            </nav>
+
+            <!-- Hamburger Button (Mobile) -->
+            <button class="navbar__hamburger" id="hamburger" aria-label="فتح القائمة" aria-expanded="false">
+                <span class="hamburger__line"></span>
+                <span class="hamburger__line"></span>
+                <span class="hamburger__line"></span>
+            </button>
+
+        </div>
+    </header>
+
+
+    <!-- ================================================
+       HERO SECTION
+       Main headline, description, CTA, coffee image
+  ================================================= -->
+    <section class="hero" id="home">
+        <div class="container hero__inner">
+
+            <!-- Text Content -->
+            <div class="hero__text reveal">
+                <span class="hero__badge">
+                    <i class="fa-solid fa-star"></i> الأفضل في مصر
+                </span>
+                <h1 class="hero__heading">
+                    ابدأ يومك<br />بكوب قهوة رائع
+                </h1>
+                <p class="hero__description">
+                    نقدم لك أفضل أنواع القهوة المحضرة بحب من أجود الحبوب حول العالم.
+                    كل كوب قصة تستحق أن تُعاش.
+                </p>
+                <a href="#menu" class="btn btn--primary">
+                    <i class="fa-solid fa-mug-hot"></i> اطلب الآن
+                </a>
+            </div>
+
+            <!-- Hero Image -->
+            <div class="hero__image-wrap reveal reveal--delay-1">
+                <div class="hero__image-blob"></div>
+                <img src="https://images.unsplash.com/photo-1509042239860-f550ce710b93?w=600&q=80" alt="كوب قهوة رائع"
+                    class="hero__img" />
+                <!-- Floating badges -->
+                <div class="hero__badge-float hero__badge-float--top">
+                    <i class="fa-solid fa-leaf"></i> طازج يومياً
+                </div>
+                <div class="hero__badge-float hero__badge-float--bottom">
+                    <i class="fa-solid fa-award"></i> جودة مضمونة
+                </div>
+            </div>
+
+        </div>
+
+        <!-- Decorative wave -->
+        <div class="hero__wave">
+            <svg viewBox="0 0 1440 80" xmlns="http://www.w3.org/2000/svg" preserveAspectRatio="none">
+                <path d="M0,40 C360,80 1080,0 1440,40 L1440,80 L0,80 Z" fill="var(--color-bg-light)" />
+            </svg>
+        </div>
+    </section>
+
+
+    <!-- ================================================
+       FEATURES SECTION
+       3 feature cards: حبوب، طعم، طازجة
+  ================================================= -->
+    <section class="features" id="features">
+        <div class="container">
+
+            <!-- Section Header -->
+            <div class="section-header reveal">
+                <span class="section-header__label">— مميزاتنا —</span>
+                <h2 class="section-header__title">لماذا تختارنا ؟</h2>
+            </div>
+
+            <!-- Feature Cards Grid -->
+            <div class="features__grid">
+
+                <div class="feature-card reveal reveal--delay-1">
+                    <div class="feature-card__icon">
+                        <i class="fa-solid fa-seedling"></i>
+                    </div>
+                    <h3 class="feature-card__title">حبوب مختارة بعناية</h3>
+                    <p class="feature-card__text">
+                        نستخدم أجود حبوب القهوة من أفضل المزارع حول العالم لنضمن لك تجربة لا مثيل لها.
+                    </p>
+                </div>
+
+                <div class="feature-card reveal reveal--delay-2">
+                    <div class="feature-card__icon">
+                        <i class="fa-solid fa-mug-saucer"></i>
+                    </div>
+                    <h3 class="feature-card__title">طعم لا يُنسى</h3>
+                    <p class="feature-card__text">
+                        وصفات فريدة تمنحك تجربة قهوة لا تُنسى، مزيج مثالي من النكهات الغنية والعميقة.
+                    </p>
+                </div>
+
+                <div class="feature-card reveal reveal--delay-3">
+                    <div class="feature-card__icon">
+                        <i class="fa-solid fa-fire-flame-curved"></i>
+                    </div>
+                    <h3 class="feature-card__title">طازجة يوميًا</h3>
+                    <p class="feature-card__text">
+                        نحرص على تحضير قهوتك بمكوّنات طازجة كل يوم للحفاظ على أعلى مستويات الجودة.
+                    </p>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ================================================
+       PRODUCTS / MENU SECTION
+       Coffee cards with image, name, price
+  ================================================= -->
+    <section class="menu" id="menu">
+        <div class="container">
+
+            <!-- Section Header with "show all" link -->
+            <div class="section-header reveal">
+                <span class="section-header__label">— قائمتنا —</span>
+                <h2 class="section-header__title">مشروباتنا المميزة</h2>
+                <a href="#" class="section-header__link">عرض جميع المشروبات <i class="fa-solid fa-arrow-left"></i></a>
+            </div>
+
+            <!-- Products Grid -->
+            <div class="menu__grid">
+
+                <div class="product-card reveal reveal--delay-1">
+                    <div class="product-card__img-wrap">
+                        <img src="https://images.unsplash.com/photo-1541167760496-1628856ab772?w=400&q=80" alt="لاتيه"
+                            class="product-card__img" />
+                        <span class="product-card__badge">الأكثر طلباً</span>
+                    </div>
+                    <div class="product-card__body">
+                        <h3 class="product-card__name">لاتيه</h3>
+                        <p class="product-card__price">45 جنيه</p>
+                        <button class="btn btn--small btn--outline">
+                            <i class="fa-solid fa-plus"></i> أضف للطلب
+                        </button>
+                    </div>
+                </div>
+
+                <div class="product-card reveal reveal--delay-2">
+                    <div class="product-card__img-wrap">
+                        <img src="https://images.unsplash.com/photo-1572442388796-11668a67e53d?w=400&q=80"
+                            alt="كابتشينو" class="product-card__img" />
+                    </div>
+                    <div class="product-card__body">
+                        <h3 class="product-card__name">كابتشينو</h3>
+                        <p class="product-card__price">40 جنيه</p>
+                        <button class="btn btn--small btn--outline">
+                            <i class="fa-solid fa-plus"></i> أضف للطلب
+                        </button>
+                    </div>
+                </div>
+
+                <div class="product-card reveal reveal--delay-3">
+                    <div class="product-card__img-wrap">
+                        <img src="https://images.unsplash.com/photo-1558618666-fcd25c85cd64?w=400&q=80" alt="موكا"
+                            class="product-card__img" />
+                    </div>
+                    <div class="product-card__body">
+                        <h3 class="product-card__name">موكا</h3>
+                        <p class="product-card__price">50 جنيه</p>
+                        <button class="btn btn--small btn--outline">
+                            <i class="fa-solid fa-plus"></i> أضف للطلب
+                        </button>
+                    </div>
+                </div>
+
+                <div class="product-card reveal reveal--delay-4">
+                    <div class="product-card__img-wrap">
+                        <img src="https://images.unsplash.com/photo-1510591509098-f4fdc6d0ff04?w=400&q=80" alt="إسبريسو"
+                            class="product-card__img" />
+                    </div>
+                    <div class="product-card__body">
+                        <h3 class="product-card__name">إسبريسو</h3>
+                        <p class="product-card__price">30 جنيه</p>
+                        <button class="btn btn--small btn--outline">
+                            <i class="fa-solid fa-plus"></i> أضف للطلب
+                        </button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+
+    <!-- ================================================
+       ABOUT SECTION
+       Brief about us with stats
+  ================================================= -->
+    <section class="about" id="about">
+        <div class="container about__inner">
+
+            <div class="about__image-wrap reveal">
+                <img src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=600&q=80" alt="مقهى CAFFÉ"
+                    class="about__img" />
+                <div class="about__exp-badge">
+                    <span class="about__exp-number">10+</span>
+                    <span class="about__exp-label">سنوات خبرة</span>
+                </div>
+            </div>
+
+            <div class="about__text reveal reveal--delay-1">
+                <span class="section-header__label">— من نحن —</span>
+                <h2 class="about__title">نحن نؤمن بأن القهوة فن وليست مجرد مشروب</h2>
+                <p class="about__description">
+                    منذ عام 2014، ونحن نقدم لك تجربة قهوة استثنائية في كل كوب. فريقنا من
+                    المتخصصين المحترفين يعمل بشغف حقيقي لإسعادك كل يوم.
+                </p>
+
+                <div class="about__stats">
+                    <div class="stat">
+                        <span class="stat__number" data-target="50000">0</span>+
+                        <span class="stat__label">عميل سعيد</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat__number" data-target="20">0</span>+
+                        <span class="stat__label">نوع قهوة</span>
+                    </div>
+                    <div class="stat">
+                        <span class="stat__number" data-target="10">0</span>+
+                        <span class="stat__label">فرع</span>
+                    </div>
+                </div>
+
+                <a href="#contact" class="btn btn--primary">تواصل معنا</a>
+            </div>
+
+        </div>
+    </section>
+
+
+    <!-- ================================================
+       PROMOTIONAL BANNER
+       Dark coffee-themed CTA banner
+  ================================================= -->
+    <section class="promo-banner">
+        <div class="promo-banner__overlay"></div>
+        <div class="container promo-banner__inner reveal">
+            <div class="promo-banner__text">
+                <h2 class="promo-banner__title">جاهز تجرب طعم مختلف؟</h2>
+                <p class="promo-banner__subtitle">
+                    اطلب الآن واستمتع بخصم 20% على أول طلب لك.
+                </p>
+            </div>
+            <a href="#menu" class="btn btn--light">
+                <i class="fa-solid fa-mug-hot"></i> اطلب الآن
+            </a>
+        </div>
+    </section>
+
+
+    <!-- ================================================
+       FOOTER
+       Logo, quick links, contact info, social icons
+  ================================================= -->
+    <footer class="footer" id="contact">
+        <div class="container footer__inner">
+
+            <!-- Brand Column -->
+            <div class="footer__col footer__col--brand">
+                <a href="#" class="footer__logo">
+                    CAFFÉ <i class="fa-solid fa-mug-hot"></i>
+                </a>
+                <p class="footer__tagline">
+                    نحن هنا لنقدم لك تجربة قهوة استثنائية كل يوم.
+                </p>
+                <div class="footer__social">
+                    <a href="#" class="footer__social-link" aria-label="Facebook">
+                        <i class="fa-brands fa-facebook-f"></i>
+                    </a>
+                    <a href="#" class="footer__social-link" aria-label="Instagram">
+                        <i class="fa-brands fa-instagram"></i>
+                    </a>
+                    <a href="#" class="footer__social-link" aria-label="Twitter">
+                        <i class="fa-brands fa-x-twitter"></i>
+                    </a>
+                </div>
+            </div>
+
+            <!-- Quick Links Column -->
+            <div class="footer__col">
+                <h4 class="footer__col-title">روابط سريعة</h4>
+                <ul class="footer__links">
+                    <li><a href="#home" class="footer__link">الرئيسية</a></li>
+                    <li><a href="#features" class="footer__link">المميزات</a></li>
+                    <li><a href="#menu" class="footer__link">القائمة</a></li>
+                    <li><a href="#about" class="footer__link">من نحن</a></li>
+                </ul>
+            </div>
+
+            <!-- Contact Column -->
+            <div class="footer__col">
+                <h4 class="footer__col-title">تواصل معنا</h4>
+                <ul class="footer__contact-list">
+                    <li>
+                        <i class="fa-solid fa-envelope"></i>
+                        <a href="mailto:info@caffe.com">info@caffe.com</a>
+                    </li>
+                    <li>
+                        <i class="fa-solid fa-phone"></i>
+                        <a href="tel:01001234567">0100 123 4567</a>
+                    </li>
+                    <li>
+                        <i class="fa-solid fa-location-dot"></i>
+                        القاهرة، مصر
+                    </li>
+                </ul>
+            </div>
+
+        </div>
+
+        <!-- Copyright Bar -->
+        <div class="footer__bottom">
+            <div class="container">
+                <p>© 2024 CAFFÉ. جميع الحقوق محفوظة.</p>
+            </div>
+        </div>
+    </footer>
+
+
+    <!-- Back to Top Button -->
+    <button class="back-to-top" id="backToTop" aria-label="العودة للأعلى">
+        <i class="fa-solid fa-arrow-up"></i>
+    </button>
+
+    <!-- Main JavaScript -->
+    <script src="/Scripts/script.js"></script>
+</body>
+
+</html>
